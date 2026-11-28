@@ -22644,5 +22644,18 @@
     "start_date_local": "2026-11-25T12:23:15Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 2211.3,
+    "elevation_gain": 8.0,
+    "id": "21149609601",
+    "moving_time": 1685.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-28T13:18:03Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

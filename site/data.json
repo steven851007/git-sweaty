@@ -12193,6 +12193,13 @@
       "subtype": "VirtualRide",
       "type": "VirtualRide",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 13,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -26560,6 +26567,15 @@
           "distance": 2855.4,
           "elevation_gain": 156.8,
           "moving_time": 1956.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21149609601"
+          ],
+          "count": 1,
+          "distance": 2211.3,
+          "elevation_gain": 8.0,
+          "moving_time": 1685.0
         }
       },
       "WeightTraining": {
@@ -26775,7 +26791,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:18:06.605111+00:00",
+  "generated_at": "2026-11-28T22:03:54.375704+00:00",
   "other_bucket": "OtherSports",
   "repo": "steven851007/git-sweaty",
   "source": "strava",
