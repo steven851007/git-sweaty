@@ -12221,6 +12221,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 17,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -23995,6 +24002,15 @@
           "distance": 8639.9,
           "elevation_gain": 89.0,
           "moving_time": 3087.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21223717101"
+          ],
+          "count": 1,
+          "distance": 10795.2,
+          "elevation_gain": 40.0,
+          "moving_time": 3527.0
         }
       },
       "Squash": {
@@ -26839,7 +26855,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T17:06:28.392175+00:00",
+  "generated_at": "2026-12-04T22:24:07.820600+00:00",
   "other_bucket": "OtherSports",
   "repo": "steven851007/git-sweaty",
   "source": "strava",
