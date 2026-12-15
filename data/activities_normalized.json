@@ -22774,5 +22774,31 @@
     "start_date_local": "2026-12-13T19:54:49Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 750.0,
+    "elevation_gain": 0.0,
+    "id": "21348978738",
+    "moving_time": 1783.0,
+    "name": "Morning Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-15T07:50:28Z",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 30641.9,
+    "elevation_gain": 313.0,
+    "id": "21350028938",
+    "moving_time": 3325.0,
+    "name": "Zwift - D\u00f9n Dash in Scotland",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T04:47:05Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
