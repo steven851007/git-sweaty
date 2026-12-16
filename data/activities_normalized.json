@@ -22813,5 +22813,31 @@
     "start_date_local": "2026-12-16T05:28:54Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 6739.6,
+    "elevation_gain": 0.0,
+    "id": "21362914532",
+    "moving_time": 2100.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-16T13:53:41Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21366401073",
+    "moving_time": 1903.0,
+    "name": "Tri strength mini",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-16T19:15:14Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
