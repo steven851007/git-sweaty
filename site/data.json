@@ -12298,6 +12298,13 @@
       "subtype": "WeightTraining",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 7,
+      "subtype": "Swim",
+      "type": "Swim",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -25495,6 +25502,15 @@
           "distance": 750.0,
           "elevation_gain": 0.0,
           "moving_time": 1783.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21372789340"
+          ],
+          "count": 1,
+          "distance": 750.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1691.0
         }
       },
       "VirtualRide": {
@@ -27015,7 +27031,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:32:30.418225+00:00",
+  "generated_at": "2026-12-17T19:37:26.478250+00:00",
   "other_bucket": "OtherSports",
   "repo": "steven851007/git-sweaty",
   "source": "strava",
