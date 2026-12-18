@@ -22852,5 +22852,18 @@
     "start_date_local": "2026-12-17T07:41:50Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 39285.0,
+    "elevation_gain": 344.0,
+    "id": "21384739911",
+    "moving_time": 4234.0,
+    "name": "Zwift - Richmond Circuit in Richmond",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-18T04:53:42Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
