@@ -22878,5 +22878,18 @@
     "start_date_local": "2026-12-19T19:06:27Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 27270.1,
+    "elevation_gain": 233.0,
+    "id": "21405649493",
+    "moving_time": 3008.0,
+    "name": "Zwift - London Flat in London",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T05:08:16Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
