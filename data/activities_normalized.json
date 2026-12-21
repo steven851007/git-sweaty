@@ -22891,5 +22891,18 @@
     "start_date_local": "2026-12-20T05:08:16Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 8783.9,
+    "elevation_gain": 0.0,
+    "id": "21416655940",
+    "moving_time": 3004.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-21T12:00:16Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
