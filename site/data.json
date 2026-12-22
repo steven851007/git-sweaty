@@ -12333,6 +12333,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 5,
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -26455,6 +26462,15 @@
           "distance": 27270.1,
           "elevation_gain": 233.0,
           "moving_time": 3008.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "21427908897"
+          ],
+          "count": 1,
+          "distance": 23504.3,
+          "elevation_gain": 449.0,
+          "moving_time": 3091.0
         }
       },
       "Walk": {
@@ -27095,7 +27111,7 @@
       }
     }
   },
-  "generated_at": "2026-12-21T22:26:46.182550+00:00",
+  "generated_at": "2026-12-22T20:44:30.613047+00:00",
   "other_bucket": "OtherSports",
   "repo": "steven851007/git-sweaty",
   "source": "strava",

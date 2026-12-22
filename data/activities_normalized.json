@@ -22904,5 +22904,18 @@
     "start_date_local": "2026-12-21T12:00:16Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 23504.3,
+    "elevation_gain": 449.0,
+    "id": "21427908897",
+    "moving_time": 3091.0,
+    "name": "Zwift - Tour Of Tewit Well in Yorkshire",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-22T05:40:55Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
