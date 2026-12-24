@@ -22943,5 +22943,31 @@
     "start_date_local": "2026-12-23T05:54:02Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 7715.7,
+    "elevation_gain": 0.0,
+    "id": "21450913796",
+    "moving_time": 2696.0,
+    "name": "Recovery run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-24T13:49:04Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 650.0,
+    "elevation_gain": 0.0,
+    "id": "21454652726",
+    "moving_time": 1222.0,
+    "name": "Evening Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-24T19:54:04Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
