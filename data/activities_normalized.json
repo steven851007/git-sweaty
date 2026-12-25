@@ -22969,5 +22969,31 @@
     "start_date_local": "2026-12-24T19:54:04Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 43534.8,
+    "elevation_gain": 330.0,
+    "id": "21460590293",
+    "moving_time": 4769.0,
+    "name": "Zwift - Watts of the Wild in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-25T05:09:53Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 325.0,
+    "elevation_gain": 0.0,
+    "id": "21464233018",
+    "moving_time": 850.0,
+    "name": "Evening Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-25T20:58:46Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
