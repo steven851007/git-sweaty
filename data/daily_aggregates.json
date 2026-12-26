@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:27:46.917876+00:00",
+  "generated_at": "2026-12-26T19:19:35.418093+00:00",
   "years": {
     "2023": {
       "Hike": {
@@ -13249,6 +13249,15 @@
           "distance": 325.0,
           "elevation_gain": 0.0,
           "moving_time": 850.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21473645713"
+          ],
+          "count": 1,
+          "distance": 650.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1496.0
         }
       },
       "VirtualRide": {
@@ -14183,6 +14192,15 @@
           "distance": 43534.8,
           "elevation_gain": 330.0,
           "moving_time": 4769.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21469468434"
+          ],
+          "count": 1,
+          "distance": 84483.0,
+          "elevation_gain": 407.0,
+          "moving_time": 8186.0
         }
       },
       "Walk": {

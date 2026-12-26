@@ -22995,5 +22995,31 @@
     "start_date_local": "2026-12-25T20:58:46Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 84483.0,
+    "elevation_gain": 407.0,
+    "id": "21469468434",
+    "moving_time": 8186.0,
+    "name": "Zwift - Pacer Group Ride with Coco",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-26T05:22:58Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 650.0,
+    "elevation_gain": 0.0,
+    "id": "21473645713",
+    "moving_time": 1496.0,
+    "name": "Evening Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-26T20:06:33Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
